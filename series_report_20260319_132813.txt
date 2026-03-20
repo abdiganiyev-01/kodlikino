@@ -1,0 +1,8 @@
+SERIAL RO'YXATI
+====================
+
+Kod: 1000
+Nomi: Test
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T08:04:04.178013+00:00
+Qismlar: 2

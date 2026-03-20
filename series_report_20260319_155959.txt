@@ -1,0 +1,128 @@
+SERIAL RO'YXATI
+====================
+
+Kod: 1000
+Nomi: Yuruvchi murdalar
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T10:00:49.424584+00:00
+Qismlar: 173
+
+Kod: 1002
+Nomi: Yuruvchi murdalar: Omon qolgan
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T10:01:59.347900+00:00
+Qismlar: 6
+
+Kod: 1003
+Nomi: Haqiqiylar
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T10:04:32.425304+00:00
+Qismlar: 54
+
+Kod: 1004
+Nomi: G'alati Narsalar
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T10:06:56.629647+00:00
+Qismlar: 42
+
+Kod: 1005
+Nomi: Yetti qirollik ritsari
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T10:08:32.883513+00:00
+Qismlar: 6
+
+Kod: 1006
+Nomi: Mashaqqatlar sari
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T10:11:05.067617+00:00
+Qismlar: 62
+
+Kod: 1007
+Nomi: Zulmat
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T10:12:24.661375+00:00
+Qismlar: 26
+
+Kod: 1008
+Nomi: Chernobyl
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T10:12:57.400108+00:00
+Qismlar: 5
+
+Kod: 1009
+Nomi: Pluribus
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T10:13:42.601134+00:00
+Qismlar: 9
+
+Kod: 1010
+Nomi: Taxtlar o'yini
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T10:16:18.803402+00:00
+Qismlar: 73
+
+Kod: 1011
+Nomi: Ajdar uyi
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T10:17:40.078472+00:00
+Qismlar: 18
+
+Kod: 1012
+Nomi: U: Derryga xush kelibsiz
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T10:18:36.824517+00:00
+Qismlar: 8
+
+Kod: 1013
+Nomi: Biz so'ngimiz
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T10:19:41.600033+00:00
+Qismlar: 16
+
+Kod: 1014
+Nomi: Miliarderlar bunkeri
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T10:20:20.921875+00:00
+Qismlar: 8
+
+Kod: 1015
+Nomi: Loki
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T10:21:17.435671+00:00
+Qismlar: 12
+
+Kod: 1016
+Nomi: Yaxshisi Saulga qo'ngiroq qiling
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T10:23:24.517547+00:00
+Qismlar: 63
+
+Kod: 1017
+Nomi: Dexter
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T10:26:26.785122+00:00
+Qismlar: 96
+
+Kod: 1018
+Nomi: Uch tana muammosi
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T10:27:16.632064+00:00
+Qismlar: 8
+
+Kod: 1019
+Nomi: Amerikani qurgan insonlar
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T10:28:00.529903+00:00
+Qismlar: 4
+
+Kod: 1020
+Nomi: Noyob buyumlar xonasi
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T10:28:34.936252+00:00
+Qismlar: 8
+
+Kod: 1021
+Nomi: Monarx: Maxluqlar merosi
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T10:29:28.220288+00:00
+Qismlar: 10

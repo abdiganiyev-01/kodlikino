@@ -1,0 +1,9 @@
+SERIAL RO'YXATI
+====================
+
+Kod: 1000
+Nomi: Yuruvchi murdalar
+Til: uzbek tilida
+Yaratilgan: 2026-03-19T07:22:18.642917+00:00
+Fasllar: 1-fasl:1-5, 2-fasl:6-8, 3-fasl:9-10, 4-fasl:11-70
+Qismlar: 10
